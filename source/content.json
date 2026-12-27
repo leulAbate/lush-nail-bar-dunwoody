@@ -1,0 +1,91 @@
+{
+  "launch": {
+    "hidden_from_search": true,
+    "show_concept_note": true
+  },
+  "salon": {
+    "site_url": "https://leulabate.github.io/lush-nail-bar-dunwoody/",
+    "phone": "(470) 359-3937",
+    "booking_url": "https://www.lldtek.org/salon/appt/UjBGZk1UQXlOamM9",
+    "directions_url": "https://www.google.com/maps/dir/?api=1&destination=Lush+Nail+Bar+Dunwoody%2C+1161+Hammond+Dr+Suite+100%2C+Dunwoody%2C+GA+30346&destination_place_id=ChIJU2Qf6l8J9YgRWRFtFe7wZC0",
+    "google_reviews_url": "https://www.google.com/maps/search/?api=1&query=Lush+Nail+Bar+Dunwoody&query_place_id=ChIJU2Qf6l8J9YgRWRFtFe7wZC0",
+    "facebook_url": "https://www.facebook.com/lnbdunwoody",
+    "google_rating": "4.8",
+    "google_review_count": "1,222"
+  },
+  "hours": {
+    "Monday": { "open": "09:30", "close": "19:45" },
+    "Tuesday": { "open": "09:30", "close": "19:45" },
+    "Wednesday": { "open": "09:30", "close": "19:45" },
+    "Thursday": { "open": "09:30", "close": "19:45" },
+    "Friday": { "open": "09:30", "close": "19:45" },
+    "Saturday": { "open": "09:30", "close": "19:45" },
+    "Sunday": { "open": "11:00", "close": "18:30" }
+  },
+  "holidays": [
+    { "date": "2026-12-31", "name": "New Year’s Eve", "open": "09:00", "close": "18:30" },
+    { "date": "2027-01-01", "name": "New Year’s Day", "open": "09:30", "close": "16:30" }
+  ],
+  "pedicures": [
+    { "name": "Rose", "minutes": 45, "image": "rose.webp" },
+    { "name": "Jelly", "minutes": 40, "image": "jelly.webp" },
+    { "name": "Lemon Refresh", "minutes": 60, "image": "lemon.webp" },
+    { "name": "Matcha", "minutes": 65, "image": "matcha.webp" },
+    { "name": "Lavender", "minutes": 60, "image": "lavender.webp" },
+    { "name": "CBD", "minutes": 70, "image": "cbd.webp" },
+    { "name": "Coffee & Milk", "minutes": 80, "image": "coffee.webp" },
+    { "name": "Detox", "minutes": 110, "image": "detox.webp" },
+    { "name": "24K Gold", "minutes": 125, "image": "gold.webp" }
+  ],
+  "menu": [
+    {
+      "group": "Hands and feet",
+      "services": [
+        { "name": "Manicure", "minutes": 20 },
+        { "name": "Gel manicure", "minutes": 30 },
+        { "name": "Natural pedicure", "minutes": 30 },
+        { "name": "Gel add-on", "minutes": 20 },
+        { "name": "French tips", "minutes": 15 },
+        { "name": "Acrylic toes", "minutes": 15 },
+        { "name": "Gel removal, toes", "minutes": 10 }
+      ]
+    },
+    {
+      "group": "Acrylic, Gel-X and builder",
+      "services": [
+        { "name": "Acrylic full set", "minutes": 60 },
+        { "name": "Acrylic fill-in", "minutes": 60 },
+        { "name": "Gel polish change on acrylic", "minutes": 40 },
+        { "name": "Gel-X", "minutes": 60 },
+        { "name": "Builder gel full set", "minutes": 45 },
+        { "name": "Builder gel fill-in", "minutes": 45 },
+        { "name": "Nail art, shape and length", "minutes": 30 }
+      ]
+    },
+    {
+      "group": "SNS dip",
+      "services": [
+        { "name": "SNS", "minutes": 40 },
+        { "name": "SNS ombré", "minutes": 50 },
+        { "name": "SNS with manicure", "minutes": null },
+        { "name": "SNS take-off", "minutes": 60 }
+      ]
+    },
+    {
+      "group": "Waxing and lashes",
+      "services": [
+        { "name": "Eyebrow wax", "minutes": null },
+        { "name": "Lip wax", "minutes": null },
+        { "name": "Chin wax", "minutes": null },
+        { "name": "Full-face wax", "minutes": null },
+        { "name": "New lash set", "minutes": null },
+        { "name": "Lash fill", "minutes": null }
+      ]
+    }
+  ],
+  "reviews": [
+    { "name": "Nikki P", "about": "Jasmin", "quote": "Her work is beautiful and she pays close attention to details. She’s also so sweet and makes the appointment a great experience. I ALWAYS leave constantly looking at my nails" },
+    { "name": "Rachel Magat", "about": "Jasmine", "quote": "I asked for a Russian manicure with chrome and it came out so beautiful!" },
+    { "name": "AN M", "about": "Sam", "quote": "I’m so glad I found her! She’s incredibly talented and has been amazing every time I’ve gone to her." }
+  ]
+}

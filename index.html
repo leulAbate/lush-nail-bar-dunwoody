@@ -223,10 +223,10 @@ d.documentElement.classList.add('js');const sw=new IntersectionObserver(es=>es.f
 // open now, in salon time
 const f=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const wd=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(f.weekday),day=f.year+'-'+f.month+'-'+f.day,m=f.hour*60+ +f.minute;
-const h={'2026-12-31':[540,1110],'2027-01-01':[570,990]}[day]||(wd?[570,1185]:[660,1110]);
+const H={"week":[[660,1110],[570,1185],[570,1185],[570,1185],[570,1185],[570,1185],[570,1185]],"special":{"2026-12-31":[540,1110],"2027-01-01":[570,990]},"lastHoliday":"2027-01-01"},h=H.special[day]||H.week[wd];
 const c=n=>(n/60|0)%12+(n%60?':'+String(n%60).padStart(2,'0'):'')+(n<720?' AM':' PM');
 $('#now').textContent=m<h[0]?'Opens at '+c(h[0]):m<h[1]?'Open until '+c(h[1]):'Closed now';
-const r=$('tr[data-d="'+wd+'"]');r&&r.classList.add('today');if(day>'2027-01-01'||day<'2026-12-01')$('#holiday').remove();
+const r=$('tr[data-d="'+wd+'"]');r&&r.classList.add('today');const hol=$('#holiday');if(hol&&day>H.lastHoliday)hol.remove();
 })();
 </script>
 </body></html>

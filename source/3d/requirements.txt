@@ -1,0 +1,4 @@
+bpy==5.0.1
+numpy==1.26.4
+pillow==13.0.0
+imageio-ffmpeg==0.8.2

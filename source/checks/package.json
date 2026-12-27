@@ -1,0 +1,6 @@
+{
+  "name": "lush-nail-bar-checks",
+  "private": true,
+  "scripts": { "check": "node check.js" },
+  "dependencies": { "puppeteer-core": "^26.3.0" }
+}
