@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://leulabate.github.io/lush-nail-bar-dunwoody/sitemap.xml
